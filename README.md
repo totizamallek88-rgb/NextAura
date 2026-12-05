@@ -111,7 +111,14 @@ A successful boot on one machine does not guarantee compatibility with another. 
 Acknowledgements
 NextAura builds on the work of the Alpine Linux project and the developers and maintainers of the open-source components it uses. Their licenses and attribution requirements 
 
-!!Due to licensing Issues with Tools Project Build on to it cannot add any type of license But Thats not Gonna stop Porject from being sucssful
-must be respected.
-NextAura Hydrogen Edition — Version 1.00 Beta
-An experimental gaming OS, built step by step.
+## Licensing Notice
+
+NextAura Hydrogen Edition includes third-party open-source software. Each component remains subject to its respective license and copyright terms.
+
+NextAura's original branding, artwork, and independently developed components may have separate licensing terms.
+
+The project does not claim ownership of third-party software included in the operating system. Required copyright notices, license texts, and corresponding source code will be provided where applicable.
+
+The licensing status of individual components must be reviewed before each public release.
+
+**Unless otherwise stated, original NextAura materials are proprietary and all rights are reserved.** This does not override or restrict the rights granted by the licenses of third-party components.
